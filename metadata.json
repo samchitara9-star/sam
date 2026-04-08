@@ -1,0 +1,5 @@
+{
+  "name": "MuscleScan AI",
+  "description": "AI-powered muscle mass analysis and fitness benchmarking using advanced vision models.",
+  "requestFramePermissions": ["camera"]
+}
